@@ -1,0 +1,16 @@
+{
+  "name": "aprender",
+  "version": "0.1.0",
+  "description": "Modo aprendizaje para Claude Code: pasos cortos y preguntas ida y vuelta para entender lo que se hace, en vez de delegarlo a ciegas.",
+  "author": { "name": "DaniloOliba" },
+  "repository": "https://github.com/DaniloOliba/aprender",
+  "keywords": ["aprendizaje", "learning", "tutor", "socratic"],
+  "userConfig": {
+    "cerebro": {
+      "type": "directory",
+      "title": "Carpeta de notas (opcional)",
+      "description": "Dónde guardar lo que ya entendiste y lo que falta repasar, por ejemplo un vault de Obsidian. Vacío: funciona sin memoria entre sesiones.",
+      "required": false
+    }
+  }
+}

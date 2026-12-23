@@ -1,0 +1,19 @@
+{
+  "description": "Recuerda en cada mensaje que el modo aprender está prendido en esta sesión.",
+  "hooks": {
+    "UserPromptExpansion": [
+      {
+        "hooks": [
+          { "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/aprender.js"], "timeout": 10 }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          { "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/aprender.js"], "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}

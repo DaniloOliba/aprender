@@ -1,0 +1,12 @@
+{
+  "name": "danilo",
+  "description": "Plugins personales de DaniloOliba para Claude Code.",
+  "owner": { "name": "DaniloOliba" },
+  "plugins": [
+    {
+      "name": "aprender",
+      "source": "./",
+      "description": "Modo aprendizaje: pasos cortos y preguntas ida y vuelta para entender lo que se hace."
+    }
+  ]
+}
